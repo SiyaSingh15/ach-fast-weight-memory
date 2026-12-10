@@ -1,0 +1,13 @@
+task,model,seed,step,loss,eval_acc,seconds
+recall,ach_const1,0,250,0.4633,0.3360,103
+recall,ach_const1,0,500,0.4914,0.5630,206
+recall,ach_const1,0,750,0.0015,0.9960,314
+recall,ach_const1,0,1000,0.0005,1.0000,420
+recall,ach_const1,0,1250,0.0002,1.0000,523
+recall,ach_const1,0,1500,0.0062,1.0000,626
+recall,ach_const1,0,1750,0.0003,1.0000,727
+recall,ach_const1,0,2000,0.0000,1.0000,838
+recall,ach_const1,0,2250,0.0001,1.0000,941
+recall,ach_const1,0,2500,0.0001,1.0000,1047
+recall,ach_const1,0,2750,0.0004,1.0000,1159
+recall,ach_const1,0,3000,0.0000,1.0000,1271
